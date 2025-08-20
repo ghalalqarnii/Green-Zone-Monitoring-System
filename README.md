@@ -33,12 +33,12 @@ The system leverages **sensors, barcode scanners, and license plate recognition*
 ---
 
 ## Analysis & Design Artifacts
-- **Use Case Model** (with descriptions & diagram)  
+- **Use Case Model**   
 - **System Context Class Model**  
-- **Static Model** (classes, attributes, operations)  
-- **Integrated Communication Diagrams** (entering & leaving flows)  
-- **State Chart** (vehicle entry/exit process)  
-- **Task Architecture** (concurrent tasks & message interfaces)  
+- **Static Model**
+- **Integrated Communication Diagrams**  
+- **State Chart** 
+- **Task Architecture** 
 
 ---
 
